@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(232, 129, 146);
+    color: white;
+    font-family: "Libre Baskerville", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:700px;
+    margin: 0;
+}
+
+button {
+    background-color: rgb(130, 109, 248);
+    color: white;
+    font-family:"Libre Baskerville", serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
+
+main {
+    text-align: center;
+    max-width: 45%;
+}
+
+img {
+    max-width: 90%;
+}
